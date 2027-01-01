@@ -1,0 +1,23 @@
+[project]
+name = "pandas-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Gelam Geetha Someswari", email = "23A81A0578@sves.org.in" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jsonref>=1.1.0",
+    "langchain-google-genai>=4.6.1",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "ragas==0.4.4",
+]
+
+[project.scripts]
+pandas-test = "pandas_test:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

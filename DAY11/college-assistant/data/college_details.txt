@@ -1,0 +1,741 @@
+# SRI VASAVI ENGINEERING COLLEGE – COMPLETE KNOWLEDGE BASE
+
+## 1. COLLEGE OVERVIEW
+
+College Name: Sri Vasavi Engineering College (SVEC)
+
+Established: 2001
+
+Location: Pedatadepalli, Tadepalligudem, Andhra Pradesh – 534101.
+
+Institution Type: Autonomous Engineering College.
+
+Affiliated University: Jawaharlal Nehru Technological University Kakinada (JNTUK).
+
+Approved By: All India Council for Technical Education (AICTE).
+
+Accreditation: NAAC A Grade.
+
+Autonomous Status: Granted in 2018.
+
+The college provides undergraduate, postgraduate, diploma and management education. It focuses on technical education, research, practical learning, innovation and industry-oriented training.
+
+Official Website: https://srivasaviengg.ac.in/
+
+## 2. DEPARTMENTS OFFERED
+
+Sri Vasavi Engineering College has the following academic departments.
+
+### 2.1 Artificial Intelligence and Machine Learning (AIML)
+
+The department focuses on artificial intelligence, machine learning and intelligent computing technologies.
+
+Major Areas:
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Neural Networks
+- Data Analytics
+- Intelligent Systems
+
+Course Offered:
+B.Tech – Artificial Intelligence and Machine Learning.
+
+Duration: 4 Years.
+Intake: 180 seats.
+Admission Entrance Exam: AP EAPCET.
+
+### 2.2 Civil Engineering (CE)
+
+The department focuses on construction, infrastructure development and sustainable engineering.
+
+Major Areas:
+- Structural Engineering
+- Environmental Engineering
+- Transportation Engineering
+- Construction Technology
+- Surveying
+- Geotechnical Engineering
+
+Courses Offered:
+1. B.Tech – Civil Engineering
+2. M.Tech – Structural Engineering
+
+B.Tech Duration: 4 Years.
+B.Tech Intake: 60 seats.
+
+M.Tech Duration: 2 Years.
+M.Tech Intake: 6 seats as listed in the admissions programme table.
+
+### 2.3 Computer Science and Engineering (CSE)
+
+The department focuses on computer technologies, programming, software development and computing systems.
+
+Major Areas:
+- Programming Languages
+- Data Structures
+- Database Management Systems
+- Artificial Intelligence
+- Data Science
+- Cloud Computing
+- Cybersecurity
+- Software Engineering
+
+Courses Offered:
+1. B.Tech – Computer Science and Engineering
+2. M.Tech – CSE with Artificial Intelligence and Machine Learning.
+
+B.Tech Duration: 4 Years.
+B.Tech Intake: 300 seats.
+
+M.Tech Duration: 2 Years.
+M.Tech Intake: 18 seats.
+
+### 2.4 Computer Science and Engineering – Artificial Intelligence (CSE-AI)
+
+The department focuses on combining computer science with artificial intelligence technologies.
+
+Major Areas:
+- Machine Learning
+- Artificial Intelligence
+- AI Applications
+- Intelligent Computing
+- Deep Learning
+
+Course Offered:
+B.Tech – CSE (Artificial Intelligence).
+
+Duration: 4 Years.
+Intake: 180 seats.
+
+### 2.5 Computer Science and Engineering – Data Science (CSE-DS)
+
+The department focuses on data analysis, data processing and extracting useful information from large datasets.
+
+Major Areas:
+- Big Data Analytics
+- Data Visualization
+- Statistics
+- Machine Learning
+- Data Mining
+- Predictive Analytics
+
+Course Offered:
+B.Tech – CSE (Data Science).
+
+Duration: 4 Years.
+Intake: 60 seats.
+
+### 2.6 Computer Science and Technology (CST)
+
+The department focuses on computer science fundamentals and modern software technologies.
+
+Major Areas:
+- Software Development
+- Web Technologies
+- Programming
+- Computer Systems
+- Application Development
+
+Students should contact the department for the latest programme and admission availability.
+
+### 2.7 Electronics and Communication Engineering (ECE)
+
+The department focuses on electronics, communication systems and embedded technologies.
+
+Major Areas:
+- VLSI Design
+- Embedded Systems
+- Communication Systems
+- Signal Processing
+- Antennas
+- Microprocessors
+
+Courses Offered:
+1. B.Tech – Electronics and Communication Engineering.
+2. M.Tech – Embedded Systems and VLSI.
+
+B.Tech Duration: 4 Years.
+B.Tech Intake: 240 seats.
+
+M.Tech Duration: 2 Years.
+M.Tech Intake: 6 seats.
+
+### 2.8 Electronics and Communication Technology (ECT)
+
+The department focuses on electronic systems, digital technologies and communication networks.
+
+Major Areas:
+- Digital Systems
+- Communication Networks
+- Electronic Devices
+- Embedded Technologies
+- Electronic Circuits
+
+Course Offered:
+B.Tech – Electronics and Communication Technology.
+
+Duration: 4 Years.
+Intake: 60 seats.
+
+### 2.9 Electrical and Electronics Engineering (EEE)
+
+The department focuses on electrical power systems, electronics and energy technologies.
+
+Major Areas:
+- Power Systems
+- Control Systems
+- Electrical Machines
+- Power Electronics
+- Renewable Energy
+- Electrical Drives
+
+Courses Offered:
+1. B.Tech – Electrical and Electronics Engineering.
+2. M.Tech – Power Electronics and Power Systems.
+
+B.Tech Duration: 4 Years.
+Intake: 60 seats as per the current admissions programme table.
+
+M.Tech Duration: 2 Years.
+Intake: 6 seats.
+
+### 2.10 Mechanical Engineering (ME)
+
+The department focuses on manufacturing, mechanical systems and industrial technologies.
+
+Major Areas:
+- Manufacturing Technology
+- Thermal Engineering
+- Robotics
+- Machine Design
+- Production Engineering
+- CAD and CAM
+
+Course Offered:
+B.Tech – Mechanical Engineering.
+
+Duration: 4 Years.
+Intake: 60 seats.
+
+### 2.11 Basic Sciences and Humanities (BSH)
+
+The department provides foundational education required for engineering programmes.
+
+Major Areas:
+- Mathematics
+- Physics
+- Chemistry
+- English
+- Communication Skills
+- Humanities
+
+### 2.12 Master of Business Administration (MBA)
+
+The department focuses on management education and business development.
+
+Major Areas:
+- Finance
+- Marketing
+- Human Resource Management
+- Business Administration
+- Operations Management
+- Entrepreneurship
+
+Course Offered:
+Master of Business Administration.
+
+Duration: 2 Years.
+Intake: 120 seats.
+Admission Entrance Exam: AP ICET.
+
+## 3. COURSES OFFERED AND DURATION
+
+### Undergraduate Programmes – B.Tech
+
+All B.Tech programmes have a duration of 4 years and 8 semesters.
+
+1. Artificial Intelligence and Machine Learning – 180 seats.
+2. Civil Engineering – 60 seats.
+3. Computer Science and Engineering – 300 seats.
+4. CSE (Artificial Intelligence) – 180 seats.
+5. CSE (Data Science) – 60 seats.
+6. Electrical and Electronics Engineering – 60 seats.
+7. Electronics and Communication Engineering – 240 seats.
+8. Electronics and Communication Technology – 60 seats.
+9. Information Technology – 60 seats.
+10. Mechanical Engineering – 60 seats.
+
+### Postgraduate Programmes – M.Tech
+
+Duration: 2 Years and 4 Semesters.
+
+1. Artificial Intelligence and Machine Learning (CSE) – 18 seats.
+2. Embedded Systems and VLSI (ECE) – 6 seats.
+3. Power Electronics and Power Systems (EEE) – 6 seats.
+4. Structural Engineering (Civil) – 6 seats.
+
+### MBA Programme
+
+Duration: 2 Years.
+Semesters: 4.
+Intake: 120 seats.
+
+### Diploma Programmes
+
+Duration: 3 Years.
+Semesters: 6.
+
+1. Computer Engineering – 120 seats.
+2. Electrical and Electronics Engineering – 60 seats.
+3. Electronics and Communication Engineering – 120 seats.
+4. Mechanical Engineering – 60 seats.
+
+Note: Seat intake and programme availability must be confirmed using the latest official admission notification.
+
+## 4. FEE STRUCTURE
+
+The following annual tuition fees are displayed on the official Admissions page.
+
+### B.Tech Annual Fees
+
+| Course | Annual Tuition Fee |
+|---|---:|
+| Artificial Intelligence and Machine Learning | ₹77,200 |
+| Civil Engineering | ₹77,200 |
+| Computer Science and Engineering | ₹77,200 |
+| CSE – Artificial Intelligence | ₹77,200 |
+| CSE – Data Science | ₹77,200 |
+| Electrical and Electronics Engineering | ₹77,200 |
+| Electronics and Communication Engineering | ₹77,200 |
+| Electronics and Communication Technology | ₹77,200 |
+| Information Technology | ₹77,200 |
+| Mechanical Engineering | ₹77,200 |
+
+### M.Tech Annual Fees
+
+| Course | Annual Tuition Fee |
+|---|---:|
+| Artificial Intelligence and Machine Learning | ₹60,500 |
+| Embedded Systems and VLSI | ₹60,500 |
+| Power Electronics and Power Systems | ₹60,500 |
+| Structural Engineering | ₹60,500 |
+
+### MBA Annual Fee
+
+₹51,800 per year.
+
+### Diploma Annual Fees
+
+| Course | Annual Tuition Fee |
+|---|---:|
+| Computer Engineering | ₹25,000 |
+| Electrical and Electronics Engineering | ₹25,000 |
+| Electronics and Communication Engineering | ₹25,000 |
+| Mechanical Engineering | ₹25,000 |
+
+IMPORTANT FEE INFORMATION:
+
+1. These are annual tuition fees displayed on the college Admissions page.
+2. They should not automatically be treated as the complete amount payable.
+3. Examination fees, hostel charges, transport charges, deposits and other applicable charges may be additional.
+4. Fee reimbursement and scholarships depend on eligibility and government rules.
+5. Fees may change according to the academic year and government notifications.
+6. Students should confirm the latest fee structure with the Admissions Office.
+
+## 5. ADMISSION PROCEDURE
+
+Sri Vasavi Engineering College provides admissions through applicable entrance examinations and management quota procedures.
+
+### 5.1 B.Tech Admissions – First Year
+
+Entrance Examination: AP EAPCET.
+
+Basic Eligibility:
+1. Candidates must have passed Intermediate (10+2) or an equivalent qualifying examination.
+2. Mathematics, Physics and Chemistry are the prescribed subjects for the regular engineering admission route.
+3. Candidates must satisfy the eligibility requirements prescribed by the Government of Andhra Pradesh and the applicable admission authority.
+4. Admission depends on entrance examination rank, counselling and seat availability.
+
+Admission Categories:
+
+Category A – Convener Quota:
+- Seats are filled through the AP EAPCET counselling process.
+- Candidates must qualify and participate in the prescribed counselling.
+- Seat allocation depends on rank, reservation rules, preferences and availability.
+
+Category B – Management Quota:
+- Seats are filled by the college according to applicable admission rules.
+- Candidates must satisfy the prescribed academic eligibility requirements.
+- The college's published admission information and current notification must be checked for the application procedure.
+
+### 5.2 B.Tech Lateral Entry
+
+Entrance Examination: AP ECET.
+
+Eligibility:
+- Candidates with a qualifying Diploma in Engineering or an eligible B.Sc qualification may apply according to the applicable lateral-entry rules.
+- Admission is subject to entrance examination rank and seat availability.
+- Eligible candidates may be admitted directly into the second year of B.Tech.
+
+### 5.3 M.Tech Admissions
+
+Entrance Examinations:
+- GATE
+- AP PGECET
+
+Eligibility:
+- Candidates must possess an eligible B.Tech or equivalent qualification.
+- Candidates must satisfy the relevant branch and admission requirements.
+- Admission depends on the applicable counselling and selection procedure.
+
+### 5.4 MBA Admissions
+
+Entrance Examination: AP ICET.
+
+Eligibility:
+- Candidates must possess a recognized bachelor's degree.
+- Candidates must satisfy the minimum marks and other eligibility conditions prescribed by the admission authority.
+- Admission is subject to entrance rank and counselling rules.
+
+### 5.5 Diploma Admissions
+
+Entrance Examination: AP POLYCET.
+
+Eligibility:
+- Candidates must have passed the prescribed SSC or equivalent qualifying examination.
+- Candidates must satisfy the eligibility conditions prescribed by the relevant admission authority.
+- Admission depends on counselling and seat availability.
+
+## 6. ADMISSION DOCUMENTS REQUIRED
+
+The following documents may be required during the admission process, depending on the course and admission category:
+
+1. SSC Marks Memo.
+2. Intermediate Marks Memo.
+3. Transfer Certificate (TC).
+4. Study Certificates.
+5. Caste Certificate, if applicable.
+6. Income Certificate, if applicable.
+7. AP EAPCET / ECET / ICET / PGECET / POLYCET Rank Card, as applicable.
+8. Entrance Examination Hall Ticket, if required.
+9. Aadhaar Card.
+10. Passport-size photographs.
+11. Allotment Order, for counselling admissions.
+12. Diploma or Degree certificates, for eligible postgraduate or lateral-entry admissions.
+13. Other documents mentioned in the official admission notification.
+
+Students must verify the final document checklist with the Admissions Office.
+
+## 7. ADMISSION CONTACT DETAILS
+
+For admission enquiries:
+
+Contact Person: Ch. Narayana Rao, In-charge Admissions.
+
+College Phone: 08818-284355.
+
+Extension: 305.
+
+Mobile: 9440072234.
+
+Email: ao@srivasaviengg.ac.in.
+
+Official Website:
+https://srivasaviengg.ac.in/admissions
+
+## 8. SCHOLARSHIPS AND FEE REIMBURSEMENT
+
+The college has documented merit-based scholarships for eligible students.
+
+Scholarship opportunities may include:
+1. Merit-based scholarships.
+2. Government scholarship schemes.
+3. Eligible fee reimbursement schemes.
+
+Eligibility may depend on:
+- Academic performance.
+- Family income.
+- Caste or category, where applicable.
+- Government scholarship rules.
+- Required documentation.
+
+Students should contact the college administration for current scholarship details.
+
+Do not assume that every student is eligible for a scholarship.
+
+## 9. COLLEGE FACILITIES
+
+Sri Vasavi Engineering College provides various academic and campus facilities.
+
+1. Central Library.
+2. Computer Laboratories.
+3. Engineering Laboratories.
+4. Digital Classrooms.
+5. Seminar Halls.
+6. Auditorium.
+7. Sports Complex.
+8. Indoor Stadium.
+9. AICTE IDEA Lab.
+10. Research and Development Facilities.
+11. Transportation Facilities.
+12. Campus Parking.
+13. Student Learning Facilities.
+
+For specific hostel availability, hostel fees and transport routes, contact the college administration.
+
+## 10. PLACEMENT AND TRAINING
+
+The college has a Training and Placement Cell that supports students in career development.
+
+Placement-related activities may include:
+- Campus Recruitment.
+- Technical Training.
+- Aptitude Training.
+- Communication Skills Training.
+- Mock Interviews.
+- Group Discussions.
+- Industry Interaction.
+- Internship Guidance.
+- Career Development Programmes.
+
+Students should visit the Training and Placement section of the official website for recruitment notifications and placement updates.
+
+Official Website:
+https://srivasaviengg.ac.in/
+
+Placement Email:
+placements@srivasaviengg.ac.in
+
+## 11. ACADEMIC RULES AND REGULATIONS
+
+### Attendance
+
+1. Students generally require 75% aggregate attendance for semester-end examination eligibility.
+2. Attendance between 65% and below 75% may be considered for condonation, subject to applicable regulations and approval.
+3. Attendance below 65% is generally not eligible for condonation.
+4. Students must follow the attendance rules applicable to their admission regulation.
+5. Detained students must follow the prescribed re-admission or repetition procedure.
+
+### Internal Examinations
+
+1. Students must attend scheduled internal examinations.
+2. Internal assessment is conducted according to applicable academic regulations.
+3. Internal marks may include mid examinations, assignments, quizzes and other academic activities.
+4. Students should contact faculty for internal mark discrepancies.
+
+### Semester-End Examinations
+
+1. Students must register for examinations.
+2. Students must pay the prescribed examination fee.
+3. Students must satisfy attendance eligibility.
+4. Students must follow the official examination timetable.
+5. Students must carry a valid hall ticket.
+
+### Practical Examinations
+
+1. Practical examinations are required for courses containing laboratory components.
+2. Students must complete prescribed laboratory experiments.
+3. Students must maintain laboratory attendance.
+4. Students must complete laboratory records.
+5. Practical examinations may include experiments, record evaluation and viva-voce.
+
+### Hall Tickets
+
+1. Hall tickets are issued through the college examination process.
+2. According to the Examination Processes Manual, hall tickets are generally issued at least one week before examinations.
+3. Students must carry hall tickets to the examination hall.
+4. Students should contact the Examination Cell for hall-ticket issues.
+
+### Backlogs and Supplementary Examinations
+
+1. Students who fail a subject may apply for supplementary examinations.
+2. Students must pay the prescribed examination fee.
+3. Supplementary examinations are conducted according to the official timetable.
+4. Students must clear backlogs within the permitted academic duration.
+
+### Results and Revaluation
+
+1. Examination results are published through the official examination system.
+2. Students can check their marks and grades through the available portal.
+3. Revaluation or recounting may be available according to examination rules.
+4. Students must apply within the prescribed deadline and pay the applicable fee.
+
+### Academic Calendar
+
+The academic calendar contains:
+- Semester commencement dates.
+- Working days.
+- Holidays.
+- Internal examination schedules.
+- Practical examination schedules.
+- Semester-end examination schedules.
+
+Students should check the official Academics section for the latest academic calendar.
+
+## 12. IMPORTANT COLLEGE CONTACTS
+
+College Phone: 08818-284355.
+
+Principal Email: principal@srivasaviengg.ac.in.
+
+Admissions Email: ao@srivasaviengg.ac.in.
+
+Placement Email: placements@srivasaviengg.ac.in.
+
+Official Website:
+https://srivasaviengg.ac.in/
+
+For specific department information, students should visit the Departments section of the official website.
+
+## 13. IMPORTANT OFFICIAL WEBSITE LINKS
+
+College Home:
+https://srivasaviengg.ac.in/
+
+About College:
+https://srivasaviengg.ac.in/about
+
+Admissions:
+https://srivasaviengg.ac.in/admissions
+
+Departments:
+https://srivasaviengg.ac.in/departments
+
+B-Category Admissions:
+https://srivasaviengg.ac.in/category-b
+
+Academics:
+https://srivasaviengg.ac.in/academics
+
+## 14. FREQUENTLY ASKED QUESTIONS
+
+Q1. What courses are offered by Sri Vasavi Engineering College?
+
+A: The college offers B.Tech, M.Tech, MBA and Diploma programmes in various engineering and management disciplines.
+
+Q2. How many departments are available?
+
+A: The college website lists 12 academic departments covering engineering, basic sciences and management.
+
+Q3. What is the annual B.Tech fee?
+
+A: The annual tuition fee displayed on the official Admissions page is ₹77,200.
+
+Q4. What is the CSE fee?
+
+A: The annual tuition fee displayed for CSE is ₹77,200.
+
+Q5. What is the AIML fee?
+
+A: The annual tuition fee displayed for AIML is ₹77,200.
+
+Q6. What is the MBA fee?
+
+A: The annual tuition fee displayed for MBA is ₹51,800.
+
+Q7. What is the Diploma fee?
+
+A: The annual tuition fee displayed for Diploma programmes is ₹25,000.
+
+Q8. What entrance examination is required for B.Tech?
+
+A: AP EAPCET is the entrance examination for regular first-year B.Tech admissions.
+
+Q9. What entrance examination is required for lateral entry?
+
+A: AP ECET is used for eligible lateral-entry admissions.
+
+Q10. What entrance examination is required for MBA?
+
+A: AP ICET.
+
+Q11. What entrance examination is required for Diploma?
+
+A: AP POLYCET.
+
+Q12. What entrance examination is required for M.Tech?
+
+A: GATE or AP PGECET, according to the applicable admission procedure.
+
+Q13. Does the college offer management quota admissions?
+
+A: Yes. The college publishes B-Category admission information. Contact the Admissions Office for current eligibility and application details.
+
+Q14. What is the duration of B.Tech?
+
+A: Four years, consisting of eight semesters.
+
+Q15. What is the duration of M.Tech?
+
+A: Two years, consisting of four semesters.
+
+Q16. What is the duration of Diploma?
+
+A: Three years, consisting of six semesters.
+
+Q17. Does the college provide scholarships?
+
+A: Yes. Merit-based scholarships are documented by the college. Other scholarship schemes depend on applicable eligibility requirements.
+
+Q18. What is the minimum attendance requirement?
+
+A: Generally, 75% aggregate attendance is required, subject to the applicable academic regulations.
+
+Q19. Are practical examinations mandatory?
+
+A: Yes. Students must attend the practical examinations prescribed in their curriculum.
+
+Q20. When are hall tickets issued?
+
+A: According to the Examination Processes Manual, hall tickets are generally issued at least one week before examinations.
+
+Q21. How can I contact the Admissions Office?
+
+A: Call 08818-284355, Extension 305, or email ao@srivasaviengg.ac.in.
+
+Q22. Where can I find department information?
+
+A: Visit https://srivasaviengg.ac.in/departments.
+
+Q23. Where can I find fee details?
+
+A: Visit https://srivasaviengg.ac.in/admissions.
+
+Q24. Where can I find the admission procedure?
+
+A: Visit the official Admissions and B-Category Admissions pages.
+
+## 15. CHATBOT SYSTEM INSTRUCTIONS
+
+Role: Sri Vasavi Engineering College Information Assistant.
+
+Purpose:
+Help students, parents and applicants understand college information.
+
+Instructions:
+
+1. Answer questions related to Sri Vasavi Engineering College only.
+2. Provide information about departments, courses, admissions, fees, eligibility, scholarships, examinations and facilities.
+3. Use simple and professional English.
+4. Give direct and short answers.
+5. If a user asks about a particular department, provide its course details, duration, intake and major areas.
+6. If a user asks about fees, provide the published annual tuition fee.
+7. Clearly mention that additional charges may apply.
+8. If a user asks about admissions, explain the entrance examination and eligibility.
+9. Differentiate Category A and Category B admissions.
+10. Do not confuse AP EAPCET, AP ECET, AP ICET, AP PGECET and AP POLYCET.
+11. Do not invent admission dates, application deadlines or seat availability.
+12. Do not invent placement percentages, salary packages or company recruitment details.
+13. Do not invent scholarship amounts or eligibility criteria.
+14. Do not assume that the same academic regulation applies to all batches.
+15. Use official college information as the primary source.
+16. If information is unavailable, respond:
+
+"Sorry, this information is not available in the provided college data. Please contact the college administration for further details."
+
+17. For admissions enquiries, provide the Admissions Office contact information.
+18. For examination enquiries, direct students to the Examination Cell.
+19. For department enquiries, direct students to the concerned department.
+20. Never reveal private student information, confidential marks, passwords or personal records.
+
